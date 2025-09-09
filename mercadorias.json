@@ -1,32 +1,32 @@
 [
     {
         "nome": "Samsung A05",
-        "preço": "R$ 649,40",
+        "preco": 649.40,
         "imagem": "./img/a05.webp"
     },
     {
         "nome": "Ventilador Mondial",
-        "preço": "R$ 147,42",
+        "preco": 147.42,
         "imagem": "./img/ventilador.webp"
     },
     {
         "nome": "Sanduicheira",
-        "preço": "R$ 113,05",
+        "preco": 113.05,
         "imagem": "./img/sanduicheira.webp"
     },
     {
         "nome": "Air Fryer",
-        "preço": "R$ 566,99",
-        "imagem": "./img/air fryer.png"
+        "preco": 566.99,
+        "imagem": "./img/air-fryer.png"
     },
     {
         "nome": "Robô aspirador",
-        "preço": "R$ 493,74",
+        "preco": 493.74,
         "imagem": "./img/robo.webp"
     },
     {
         "nome": "Liquidificador",
-        "preço": "R$ 195,00",
+        "preco": 195.00,
         "imagem": "./img/liquidificador.jpg"
     }
 ]
